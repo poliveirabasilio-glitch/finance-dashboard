@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(grep LISTEN:*)",
+      "Bash(cat:*)",
+      "Bash(vercel:*)",
+      "Bash(npx vercel:*)",
+      "Bash(lsof:*)"
+    ]
+  }
+}
